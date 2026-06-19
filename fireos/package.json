@@ -1,0 +1,32 @@
+{
+  "name": "ChartsFireos",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "start": "react-native start"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-native": "0.76.9",
+    "react-native-svg": "~15.11.0",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-chart-kit": "^6",
+    "react-native-gifted-charts": "^1",
+    "react-native-svg-charts": "^5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.3",
+    "@babel/runtime": "^7.25.0",
+    "@react-native-community/cli": "15.0.1",
+    "@react-native-community/cli-platform-android": "15.0.1",
+    "@react-native/babel-preset": "0.76.9",
+    "@react-native/metro-config": "0.76.9",
+    "typescript": "5.0.4"
+  },
+  "engines": {
+    "node": ">= 18"
+  }
+}

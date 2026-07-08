@@ -2,8 +2,7 @@
 
 Three React Native charting libraries — **react-native-chart-kit**,
 **react-native-gifted-charts**, and **react-native-svg-charts** — rendering from the
-**same demo code** on both Amazon TV platforms: **Fire OS** (Android-based) and **Vega**
-(Amazon's Kepler OS).
+**same demo code** on both Amazon TV platforms: **Fire OS** (Android-based) and **Vega**.
 
 All three draw through `react-native-svg`, so one screen exercises all three render paths
 at once: a bezier line chart (chart-kit), a colored bar chart (gifted-charts), and a line
@@ -23,7 +22,7 @@ The demo (`shared/App.tsx`) is byte-for-byte identical across both platforms.
 ```
 shared/App.tsx     ← the demo (identical on both platforms)
 fireos/            ← bare React Native (Android) app
-vegaos/            ← Kepler app (expo template — for the gradient port)
+vegaos/            ← Vega app (expo template — for the gradient port)
 docs/              ← on-device screenshots (real hardware)
 ```
 
@@ -40,7 +39,7 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 (`react-native-svg@^6 || ^7`); it renders fine against modern svg — the peer range is just
 outdated metadata.
 
-## Vega (Kepler)
+## Vega
 
 Built from the **expo** Vega template because **gifted-charts** needs a linear-gradient
 module. Key wiring:
